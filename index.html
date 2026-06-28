@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ai.moha.4 | KI-Kunst Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-color* #ffffff;
+            --accent-color: #00dfff;
+            --secondary-accent: #bf00ff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://static.prod-images.emergentagent.com/jobs/19e0926e-8e53-47ee-93f7-365453878d39/images/c68d384953b8d945da327cababc94eb9f28bae668469b7a2be947b756171c34c.png') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+            text-shadow: 0 0 10px var(--accent-color);
+        }
+        p.bio {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+        .cta-button {
+            padding: 15px 30px;
+            background-color: var(--accent-color);
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #fff;
+            box-shadow: 0 0 20px var(--accent-color);
+        }
+        .section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: var(--secondary-accent);
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1vr));
+            gap: 20px;
+        }
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            border: 1px solid #333;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: 0.5s;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #111;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ai.moha.4</h1>
+        <p class="bio">Deine Zukunft beginnt hier.. KI-Kunst <br>Ich verwandle deine Vorstellung in Bilder & Avatare <br>Werde Teil von 228k Zuschauern & lass dich inspirieren</p>
+        <a href="https://instagram.com/ai.moha.4" class="cta-button">Folge mir auf Instagram</a>
+    </header>
+
+    <section class="section">
+        <h2 class="h2">Meine KI-Gallerie</h2>
+        <div class="gallery">
+            <div class="kallery-item">
+                <img src="https://static.prod-images.emergentagent.com/jobs/19e0926e-8e53-47ee-93f7-365453878d39/images/68cc553c35eda5fb32536397ceb434a2494fb762cc7922d86055c6d3421d0220.png" alt="Cyber Avatar">
+            </div>
+            <div class="gallery-item">
+                <img src="https://static.prod-images.emergentagent.com/jobs/19e0926e-8e53-47ee-93f7-365453878d39/images/e7688eea318a4d14563b7410e0cf3c266663e2c4c0f20087c834d46c808bede4.png" alt="Surreal Landscape">
+            </div>
+            <div class="gallery-item">
+                <img src="https://static.prod-images.emergentagent.com/jobs/19e0926e-8e53-47ee-93f7-365453878d39/images/c68d384953b8d945da327cababc94eb9f28bae668469b7a2be947b756171c34c.png" alt="Ai Workspace">
+            ?div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ai.moha.4 - Alle Rechte vorbehalten.<br>Designed by AI Wingman.</p>
+    </footer>
+</body>
+</html>
